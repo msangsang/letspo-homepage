@@ -165,6 +165,180 @@
       .contact-actions { width:100%; }
       .contact-actions .btn { flex:1; }
     }
+    
+/* =================================
+   LETSPO 모바일 반응형 개선
+================================= */
+
+@media (max-width: 760px) {
+
+  .wrap {
+    width: calc(100% - 32px);
+  }
+
+  /* 상단 메뉴 */
+  .nav {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 12px 0;
+    gap: 10px;
+  }
+
+  .navlinks {
+    display: none;
+  }
+
+  .nav-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .nav-shop,
+  .nav-cta {
+    width: 100%;
+    min-height: 46px;
+    justify-content: center;
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  /* 메인 화면 */
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 45px 0 20px;
+    gap: 10px;
+  }
+
+  h1 {
+    font-size: clamp(36px, 9vw, 46px);
+  }
+
+  .hero-copy {
+    font-size: 15px;
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    padding: 12px 5px;
+    font-size: 12px;
+  }
+
+  .hero-art {
+    min-height: 260px;
+    overflow: hidden;
+  }
+
+  .orb {
+    width: 250px;
+    height: 250px;
+  }
+
+  .equipment {
+    transform: scale(.72);
+  }
+
+  /* 사업 분야 */
+  section {
+    padding: 60px 0;
+  }
+
+  .services {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .service {
+    padding: 17px 12px;
+  }
+
+  .service h3 {
+    font-size: 15px;
+  }
+
+  .service p {
+    font-size: 12px;
+  }
+
+  /* 렛스포의 약속 */
+  .trust-grid,
+  .repair {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .trust-panel {
+    padding: 25px;
+  }
+
+  .trust-panel .big {
+    font-size: 29px;
+  }
+
+  .repair-visual {
+    min-height: 210px;
+    font-size: 75px;
+  }
+
+  .repair-copy h2 {
+    font-size: 29px;
+  }
+
+  /* 상담 영역 */
+  .contact-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .contact-actions .btn {
+    width: 100%;
+    padding: 12px 5px;
+    font-size: 12px;
+  }
+
+  /* 하단 정보 */
+  .footer-inner {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+/* 작은 스마트폰 */
+@media (max-width: 380px) {
+  .hero-actions,
+  .contact-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .service {
+    padding: 14px 10px;
+  }
+
+  .service h3 {
+    font-size: 14px;
+  }
+
+  .service p {
+    font-size: 11px;
+  }
+}
+
   </style>
 </head>
 <body>
